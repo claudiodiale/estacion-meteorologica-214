@@ -5,22 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>Estación Meteorológica 214</title>
-  <link rel="manifest" href="manifest.json">
-  <meta http-equiv="refresh" content="0;url=https://www.wunderground.com/dashboard/pws/ISANTA2526">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon.png">
 </head>
-  <script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js');
-  });
-}
-</script>
 <body>
-  <p>Abriendo Estación Meteorológica 214...</p>
-  <p>
-    <a href="https://www.wunderground.com/dashboard/pws/ISANTA2526">
-      Abrir estación meteorológica
-    </a>
-  </p>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+  </script>
+
+  <script>
+    window.location.replace(
+      'https://www.wunderground.com/dashboard/pws/ISANTA2526'
+    );
+  </script>
 </body>
 </html>
