@@ -8,6 +8,13 @@
   <link rel="manifest" href="manifest.json">
   <meta http-equiv="refresh" content="0;url=https://www.wunderground.com/dashboard/pws/ISANTA2526">
 </head>
+  <script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js');
+  });
+}
+</script>
 <body>
   <p>Abriendo Estación Meteorológica 214...</p>
   <p>
