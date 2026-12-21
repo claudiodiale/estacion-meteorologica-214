@@ -1,20 +1,65 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<title>Santa Isabel 214</title>
+<meta name="theme-color" content="#0879d1">
+
+<title>Estación Meteorológica de la 214</title>
+
 <link rel="manifest" href="./manifest.json">
-<link rel="icon" href="./icon-192.png">
+<link rel="icon" href="./icon.png">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #eaf6ff;
+  font-family: Arial, sans-serif;
+}
+
+.portada {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+}
+
+.portada img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.boton {
+  position: absolute;
+  left: 2.5%;
+  top: 78.5%;
+  width: 95%;
+  height: 12%;
+  display: block;
+  border-radius: 35px;
+}
+</style>
 </head>
+
 <body>
-<p>Abriendo estación meteorológica...</p>
-<script>
-window.location.replace(
-"https://www.wunderground.com/dashboard/pws/ISANTA2526"
-);
-</script>
+
+<div class="portada">
+
+<img src="./portada.png"
+     alt="Estación Meteorológica de la 214">
+
+<a class="boton"
+   href="https://www.wunderground.com/dashboard/pws/ISANTA2526"
+   aria-label="Ingresar a la estación meteorológica">
+</a>
+
+</div>
+
 </body>
 </html>
