@@ -1,0 +1,19 @@
+{
+  "name": "Estación Meteorológica 214",
+  "short_name": "Estación 214",
+  "description": "Estación meteorológica Santa Isabel",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
