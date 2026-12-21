@@ -15,6 +15,13 @@ ABRIR ESTACIÓN METEOROLÓGICA
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js');
 }
+
+if (window.matchMedia('(display-mode: standalone)').matches ||
+    window.matchMedia('(display-mode: minimal-ui)').matches) {
+  window.location.replace(
+    'https://www.wunderground.com/dashboard/pws/ISANTA2526'
+  );
+}
 </script>
 
 </body>
