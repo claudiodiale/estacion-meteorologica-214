@@ -4,18 +4,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<title>Estación Meteorológica Santa Isabel</title>
+<meta name="theme-color" content="#101820">
+<title>Estación Meteorológica 214</title>
 
 <link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.png">
+<link rel="apple-touch-icon" href="./icon.png">
 
-<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
-
-<link rel="apple-touch-icon" href="./icon-192.png">
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #101820;
+}
+iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+</style>
 </head>
+
 <body>
-<script>
-window.location.replace("https://www.wunderground.com/dashboard/pws/ISANTA2526");
-</script>
+<iframe
+src="https://www.wunderground.com/dashboard/pws/ISANTA2526"
+allowfullscreen>
+</iframe>
 </body>
 </html>
